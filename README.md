@@ -23,4 +23,4 @@ DEMO: https://barnbuddy.netlify.app/
 
 ## Author
 
-- Insta - [@achikochi\_](https://www.instagram.com/achikochi_/)
+- Insta - [@krxley\_](https://www.instagram.com/krxley/)
